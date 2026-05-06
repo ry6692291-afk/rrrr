@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nature Beauty</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eaf7ea;
+    }
+
+    header {
+      background: #36c47f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+    }
+
+    .hero {
+      height: 400px;
+      background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px black;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .text {
+      text-align: center;
+      padding: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  🌿 Nature Beauty
+</header>
+
+<div class="hero">
+  Feel the Peace of Nature 🌄
+</div>
+
+<div class="text">
+  Nature gives us peace, fresh air, and happiness. Explore the beauty of forests, mountains, and rivers.
+</div>
+
+<div class="gallery">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Forest">
+  <img src="https://images.unsplash.com/photo-1493244040629-496f6d136cc3" alt="Mountain">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Ocean">
+  <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Lake">
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Sunset">
+  <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Trees">
+</div>
+
+<footer>
+  🌍 Protect Nature | Love Earth
+</footer>
+
+</body>
+</html>
